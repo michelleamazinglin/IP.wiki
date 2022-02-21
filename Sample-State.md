@@ -1,6 +1,7 @@
 Sample State in OverworldMap.js
 
-`window.OverworldMaps = {
+```javascript
+window.OverworldMaps = {
   Home: {
     lowerSrc: "./dist/images/maps/Homelower.png",
     upperSrc: "./dist/images/maps/HomeUpper.png",
@@ -37,4 +38,4 @@ Sample State in OverworldMap.js
         ],
     },
   }
-}`
+}```
